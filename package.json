@@ -16,8 +16,8 @@
   "type": "module",
   "exports": {
     ".": "./main.js",
-    "helper": "./helper.js",
-    "converter": "./converter.js",
-    "shape": "./shape.js"
+    "./helper": "./helper.js",
+    "./converter": "./converter.js",
+    "./shape": "./shape.js"
   }
 }
